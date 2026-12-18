@@ -82,7 +82,7 @@
 .quote-band p { color:white; font-size:20px; font-weight:400; max-width:950px; }
 .leadership { background:var(--research-surface); }
 .leader-card { border-radius:12px; border:1px solid #e0e7ec; box-shadow:0 2px 6px #14355003; }
-.leader-monogram { color:var(--research-teal); background:#e5f2ef; font-weight:600; }
+.leader-monogram { color:var(--research-teal);  background:#F3F4F6; font-weight:600; }
 .leader-card h3 { font-size:18px; }
 .leader-role { color:var(--research-teal); }
 .page-heading-centered { max-width:none; background:var(--research-navy); padding:72px 24px; margin-bottom:64px; }

@@ -71,7 +71,7 @@
 .service-subtitle { margin:8px 0 15px; color:#394889; }
 .leadership { background:#f7f8fc; }
 .leader-card { background:white; padding:30px; border:1px solid #edf0f6; border-radius:16px; }
-.leader-monogram { width:65px; height:65px; border-radius:50%; display:grid; place-items:center; background:#edf0fa; color:#394889; font-size:21px; margin-bottom:25px; }
+.leader-monogram { width:80px; height:80px; border-radius:50%; display:grid; place-items:center; background:#edf0fa; color:#394889; font-size:21px; margin-bottom:25px; }
 .leader-role { color:#394889; margin:8px 0 20px; }
 .cta { @apply flex flex-col items-start justify-between gap-8 py-20 md:flex-row md:items-center; }
 .cta h2 { @apply text-3xl font-semibold; max-width:650px; }
